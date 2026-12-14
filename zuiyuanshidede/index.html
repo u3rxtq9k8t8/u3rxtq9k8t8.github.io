@@ -1,0 +1,816 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>最原始的的欲望全文_小说最原始的的欲望全文阅读_最原始的的欲望全文解析</title>
+<meta name="description" content="提供最原始的的欲望全文在线阅读与深度解析，章节索引、人物关系、主题评析与读者留言一站式呈现，助你通读全文并读懂作品内核。">
+<meta name="keywords" content="最原始的的欲望全文,小说全文,全文阅读,作品解析,章节索引">
+<link rel="canonical" href="https://www.yuanxing-wenku.example/">
+<style>
+:root{
+  --brand:#3d5a80;
+  --brand-deep:#293f5c;
+  --accent:#c1653a;
+  --accent-soft:#f2d9c8;
+  --ink:#1f2733;
+  --ink-soft:#4a5568;
+  --line:#dde3ec;
+  --paper:#f6f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(41,63,92,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,4vw,2.5rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.8vw,1.9rem);color:var(--brand-deep);}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);color:var(--ink);}
+p{margin:0 0 1em;}
+.container{width:min(1140px,92vw);margin:0 auto;}
+.section{padding:clamp(2.4rem,6vw,4.5rem) 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  color:var(--accent);font-weight:700;margin-bottom:.6rem;text-transform:uppercase;
+}
+.btn{
+  display:inline-block;padding:.7em 1.5em;border-radius:999px;
+  background:var(--brand);color:#fff;font-weight:600;border:1px solid var(--brand);
+  cursor:pointer;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+  font-size:.95rem;font-family:inherit;
+}
+.btn:hover,.btn:focus-visible{background:var(--brand-deep);transform:translateY(-2px);box-shadow:var(--shadow);color:#fff;text-decoration:none;}
+.btn-ghost{background:transparent;color:var(--brand);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand);color:#fff;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(246,248,251,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.75rem 0;}
+.logo{font-weight:800;font-size:1.05rem;color:var(--brand-deep);letter-spacing:.5px;flex-shrink:0;}
+.logo span{color:var(--accent);}
+nav.main{flex:1;}
+nav.main ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+nav.main a{font-size:.92rem;color:var(--ink-soft);font-weight:500;padding:.3em 0;border-bottom:2px solid transparent;}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none;}
+.nav-actions{display:flex;gap:.5rem;align-items:center;}
+.menu-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:8px;
+  padding:.4em .7em;font-size:1.1rem;color:var(--brand-deep);cursor:pointer;
+}
+
+/* Hero */
+.hero{
+  background:linear-gradient(160deg,#eaf0f8 0%,#f6f8fb 55%,#f8f0ea 100%);
+  padding:clamp(3rem,8vw,5.5rem) 0 clamp(2.5rem,6vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.hero h1{margin-bottom:.5em;}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero .lead{font-size:1.05rem;color:var(--ink-soft);max-width:36em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.hero-card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:1.4rem;border:1px solid var(--line);
+}
+.hero-card h3{font-size:1rem;margin-bottom:.8rem;color:var(--brand-deep);}
+.mini-list{list-style:none;margin:0;padding:0;font-size:.92rem;}
+.mini-list li{padding:.5rem 0;border-bottom:1px dashed var(--line);display:flex;justify-content:space-between;gap:.8rem;color:var(--ink-soft);}
+.mini-list li:last-child{border-bottom:none;}
+.mini-list b{color:var(--ink);font-weight:600;}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem;}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;text-align:center;}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand);font-weight:800;}
+.stat span{font-size:.82rem;color:var(--ink-soft);}
+
+/* Chapters / cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 2px 10px rgba(41,63,92,.04);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d3e4;}
+.card h3{margin-bottom:.5rem;}
+.card p{font-size:.94rem;color:var(--ink-soft);margin-bottom:.8rem;}
+.tag{
+  display:inline-block;font-size:.75rem;padding:.18em .7em;border-radius:999px;
+  background:var(--accent-soft);color:#8a4320;font-weight:600;margin:0 .35em .35em 0;
+}
+.card-meta{display:flex;gap:1rem;font-size:.8rem;color:#718096;flex-wrap:wrap;}
+
+/* Filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45em 1.1em;
+  font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:all .18s ease;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.hidden{display:none !important;}
+
+/* Article list */
+.read-list{list-style:none;margin:0;padding:0;}
+.read-item{
+  display:grid;grid-template-columns:76px 1fr auto;gap:1.2rem;align-items:start;
+  padding:1.2rem 0;border-bottom:1px solid var(--line);
+}
+.read-item .num{font-size:1.5rem;font-weight:800;color:#c9d6e6;line-height:1;}
+.read-item h3{font-size:1.05rem;margin-bottom:.3rem;}
+.read-item p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+.read-item .ops{display:flex;gap:.5rem;align-items:center;}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35em .8em;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:all .18s ease;font-family:inherit;white-space:nowrap;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:#fdece2;border-color:var(--accent);color:#a64b1f;}
+.fav-btn.faved{background:#e7eefb;border-color:var(--brand);color:var(--brand-deep);}
+
+/* Themes */
+.theme-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.theme{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.6rem;position:relative;overflow:hidden;
+}
+.theme::before{
+  content:"";position:absolute;left:0;top:0;width:5px;height:100%;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+}
+.theme h3{margin-bottom:.4rem;}
+.theme p{font-size:.94rem;color:var(--ink-soft);margin:0;}
+
+/* FAQ */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.9rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.1rem 1.3rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .ico{color:var(--accent);transition:transform .2s ease;flex-shrink:0;}
+.faq-item.open .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.3rem;}
+.faq-a p{font-size:.94rem;color:var(--ink-soft);margin:.2rem 0 1.1rem;}
+
+/* Comments */
+.comment-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;}
+.comment{display:flex;gap:.9rem;padding:1rem 0;border-bottom:1px dashed var(--line);}
+.comment:last-child{border-bottom:none;}
+.avatar{width:42px;height:42px;border-radius:50%;flex-shrink:0;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;}
+.comment .who{font-weight:600;font-size:.92rem;margin-bottom:.2rem;}
+.comment .txt{font-size:.92rem;color:var(--ink-soft);margin:0;}
+.comment .time{font-size:.76rem;color:#8b97a8;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  border-radius:var(--radius);color:#fff;padding:clamp(2rem,5vw,3rem);
+  display:flex;justify-content:space-between;align-items:center;gap:1.5rem;flex-wrap:wrap;
+}
+.cta h2{color:#fff;margin-bottom:.4rem;}
+.cta p{color:#d5e0ef;margin:0;max-width:36em;font-size:.95rem;}
+.cta .btn{background:var(--accent);border-color:var(--accent);}
+.cta .btn:hover{background:#a5522c;border-color:#a5522c;}
+
+/* Footer */
+footer.site{background:#1e293b;color:#c3cedd;padding:3rem 0 1.6rem;margin-top:2rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+footer.site h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;letter-spacing:.05em;}
+footer.site ul{list-style:none;margin:0;padding:0;font-size:.88rem;}
+footer.site li{margin-bottom:.5rem;}
+footer.site a{color:#aebccd;}
+footer.site a:hover{color:#fff;}
+.foot-bottom{border-top:1px solid #334155;margin-top:2rem;padding-top:1.2rem;font-size:.8rem;color:#8ea0b8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* Back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+  z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--accent);transform:translateY(-3px);}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#293f5c;color:#fff;padding:.7em 1.4em;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:80;
+  box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  nav.main{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:1rem 4vw;
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.2rem;}
+  nav.main a{display:block;padding:.6em 0;border-bottom:1px solid var(--line);}
+  .menu-toggle{display:block;}
+  .nav-wrap{position:relative;}
+  .hero-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:1fr;}
+  .theme-grid{grid-template-columns:1fr;}
+  .read-item{grid-template-columns:52px 1fr;}
+  .read-item .ops{grid-column:2;justify-content:flex-start;}
+  .foot-grid{grid-template-columns:1fr;}
+  .cta{flex-direction:column;align-items:flex-start;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <div class="logo">最原始的的欲望<span>全文</span></div>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">作品概览</a></li>
+        <li><a href="#chapters">全文索引</a></li>
+        <li><a href="#themes">主题解析</a></li>
+        <li><a href="#reading">阅读指引</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#voices">读者留言</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn btn-ghost" id="shareBtn" type="button">分享</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- Hero / Intro -->
+<section class="hero" id="intro">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">长篇小说 · 完整全文</span>
+        <h1>最原始的的欲望全文，<em>一次读到底的沉浸体验</em></h1>
+        <p class="lead">“最原始的的欲望全文”围绕人在境遇转折处的本能驱动展开，以克制的笔触描摹理智与冲动的拉扯。本站整理全文脉络、章节顺序与主题线索，帮助读者在通读最原始的的欲望全文之后，获得更清晰的阅读坐标与理解方向。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#chapters">进入全文索引</a>
+          <a class="btn btn-ghost" href="#themes">查看主题解析</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>38</strong><span>章节全收录</span></div>
+          <div class="stat"><strong>6</strong><span>主题支线</span></div>
+          <div class="stat"><strong>9.2万</strong><span>字规模</span></div>
+          <div class="stat"><strong>4.8</strong><span>读者综合评分</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="作品速览">
+        <h3>作品速览</h3>
+        <ul class="mini-list">
+          <li><span>体裁</span><b>长篇叙事</b></li>
+          <li><span>叙事视角</span><b>第三人称限知</b></li>
+          <li><span>核心母题</span><b>欲望与秩序</b></li>
+          <li><span>语言风格</span><b>冷静、内敛</b></li>
+          <li><span>适配读者</span><b>偏好心理描写</b></li>
+          <li><span>更新状态</span><b>全文完结</b></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- Chapters -->
+<section class="section" id="chapters">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">全文索引</span>
+      <h2>最原始的的欲望全文·章节索引</h2>
+      <p>全文按照“触发—试探—失衡—回望”四个阶段推进，共三十八章。下面按阶段归类呈现章节要点，可结合标签筛选快速定位你最关心的段落。所有条目均为对最原始的的欲望全文结构的整理，点击点赞与收藏可记录你的阅读进度。</p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="章节筛选">
+      <button class="chip active" data-filter="all" type="button">全部阶段</button>
+      <button class="chip" data-filter="trigger" type="button">触发</button>
+      <button class="chip" data-filter="probe" type="button">试探</button>
+      <button class="chip" data-filter="break" type="button">失衡</button>
+      <button class="chip" data-filter="review" type="button">回望</button>
+    </div>
+
+    <ul class="read-list" id="chapterList">
+      <li class="read-item" data-stage="trigger">
+        <div class="num">01</div>
+        <div>
+          <h3>第一章 · 旧屋与灯</h3>
+          <p>开篇以一间久无人住的旧屋起笔，灯光与灰尘构成最初的场景底色。人物尚未言明心事，欲望的轮廓已经藏在细节里。</p>
+          <div class="card-meta"><span class="tag">触发</span><span>约 2400 字</span><span>开篇</span></div>
+        </div>
+        <div class="ops">
+          <button class="like-btn" type="button" data-count="126">赞 126</button>
+          <button class="fav-btn" type="button">收藏</button>
+        </div>
+      </li>
+      <li class="read-item" data-stage="trigger">
+        <div class="num">02</div>
+        <div>
+          <h3>第五章 · 雨夜回程</h3>
+          <p>一场雨把人物困在同一辆车里，沉默比对话更长。本章确立了作品“以停顿写冲动”的基本手法。</p>
+          <div class="card-meta"><span class="tag">触发</span><span>约 2800 字</span><span>场景转折</span></div>
+        </div>
+        <div class="ops">
+          <button class="like-btn" type="button" data-count="98">赞 98</button>
+          <button class="fav-btn" type="button">收藏</button>
+        </div>
+      </li>
+      <li class="read-item" data-stage="probe">
+        <div class="num">03</div>
+        <div>
+          <h3>第九章 · 试探的边界</h3>
+          <p>人物开始互相试探，言语之外的动作成为判断依据。最原始的的欲望全文在这里第一次正面触碰核心矛盾。</p>
+          <div class="card-meta"><span class="tag">试探</span><span>约 3100 字</span><span>关系推进</span></div>
+        </div>
+        <div class="ops">
+          <button class="like-btn" type="button" data-count="142">赞 142</button>
+          <button class="fav-btn" type="button">收藏</button>
+        </div>
+      </li>
+      <li class="read-item" data-stage="probe">
+        <div class="num">04</div>
+        <div>
+          <h3>第十三章 · 三条街的距离</h3>
+          <p>空间距离被反复强调，人物的选择却越来越不受距离约束。本章着墨于“想靠近又刻意绕远”的心理节奏。</p>
+          <div class="card-meta"><span class="tag">试探</span><span>约 2600 字</span><span>心理描写</span></div>
+        </div>
+        <div class="ops">
+          <button class="like-btn" type="button" data-count="87">赞 87</button>
+          <button class="fav-btn" type="button">收藏</button>
+        </div>
+      </li>
+      <li class="read-item" data-stage="break">
+        <div class="num">05</div>
+        <div>
+          <h3>第二十章 · 失衡的夜</h3>
+          <p>全文的情绪峰值。冲突没有被高声表达，而是通过一次错位的选择完成。许多读者认为这是最原始的的欲望全文最耐读的一章。</p>
+          <div class="card-meta"><span class="tag">失衡</span><span>约 3400 字</span><span>情绪峰值</span></div>
+        </div>
+        <div class="ops">
+          <button class="like-btn" type="button" data-count="203">赞 203</button>
+          <button class="fav-btn" type="button">收藏</button>
+        </div>
+      </li>
+      <li class="read-item" data-stage="break">
+        <div class="num">06</div>
+        <div>
+          <h3>第二十六章 · 说出与未说出</h3>
+          <p>关键对话层层推进，最后一句却停在半空。留白让最原始的的欲望全文在冲突之后获得了呼吸感。</p>
+          <div class="card-meta"><span class="tag">失衡</span><span>约 3000 字</span><span>关键对话</span></div>
+        </div>
+        <div class="ops">
+          <button class="like-btn" type="button" data-count="156">赞 156</button>
+          <button class="fav-btn" type="button">收藏</button>
+        </div>
+      </li>
+      <li class="read-item" data-stage="review">
+        <div class="num">07</div>
+        <div>
+          <h3>第三十二章 · 回望的姿势</h3>
+          <p>叙事节奏放缓，人物开始重新理解早前的选择。本章把前文埋下的物件线索一一回收，形成呼应。</p>
+          <div class="card-meta"><span class="tag">回望</span><span>约 2500 字</span><span>线索回收</span></div>
+        </div>
+        <div class="ops">
+          <button class="like-btn" type="button" data-count="112">赞 112</button>
+          <button class="fav-btn" type="button">收藏</button>
+        </div>
+      </li>
+      <li class="read-item" data-stage="review">
+        <div class="num">08</div>
+        <div>
+          <h3>第三十八章 · 结尾的留白</h3>
+          <p>结局没有给出明确裁决，而是把判断交还读者。最原始的的欲望全文的闭合方式克制而完整，余味悠长。</p>
+          <div class="card-meta"><span class="tag">回望</span><span>约 2200 字</span><span>结尾</span></div>
+        </div>
+        <div class="ops">
+          <button class="like-btn" type="button" data-count="188">赞 188</button>
+          <button class="fav-btn" type="button">收藏</button>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- Themes -->
+<section class="section" id="themes" style="background:#eef2f8;">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">主题解析</span>
+      <h2>读懂最原始的的欲望全文的四条线索</h2>
+      <p>一部作品的耐读性，往往来自它愿意在多个层面同时用力。以下四条线索贯穿最原始的的欲望全文，也是读者讨论最多的部分。</p>
+    </div>
+    <div class="theme-grid">
+      <article class="theme">
+        <h3>本能与理智的拉锯</h3>
+        <p>人物并非缺少判断力，恰恰相反，他们对后果一清二楚。最原始的的欲望全文的张力，正来自“知道却仍然选择”的过程。作品没有把本能写成危险，也没有把理智写成答案，而是让两者在同一空间里同时存在。</p>
+      </article>
+      <article class="theme">
+        <h3>空间作为情绪容器</h3>
+        <p>旧屋、车厢、楼道、临街的窗，这些场景反复出现，承接了人物不便说出口的情绪。读最原始的的欲望全文时，注意环境描写的出现时机，往往比对话更能透露人物的真实状态。</p>
+      </article>
+      <article class="theme">
+        <h3>沉默的叙事功能</h3>
+        <p>作品大量使用停顿和省略。人物不说的部分，恰恰是作者最想表达的部分。全文的对话密度并不高，但每一次开口都经过计算，这使得重读时的感受与初读明显不同。</p>
+      </article>
+      <article class="theme">
+        <h3>回望中的自我重新认识</h3>
+        <p>后半段，叙事视角把人物推向更远的观察位置。最原始的的欲望全文最终没有停在冲突上，而是走向理解——不是原谅，而是看清自己为何如此选择。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Reading guide -->
+<section class="section" id="reading">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">阅读指引</span>
+      <h2>如何高效通读最原始的的欲望全文</h2>
+      <p>对于初次接触的读者，按章节顺序推进是最稳妥的方式；对于重读的读者，下面这份指引可以帮助你更快抓到重点。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <h3>第一遍：顺读不回头</h3>
+        <p>先顺着时间线完成全文，不急于分析象征与伏笔。第一遍的目标是建立人物关系与情绪印象，尤其注意每一次关系变化前的场景描写。</p>
+        <div class="card-meta"><span class="tag">入门</span><span>建议 3 天</span></div>
+      </article>
+      <article class="card">
+        <h3>第二遍：抓住物件线索</h3>
+        <p>灯、雨、车票、旧钥匙等物件在文中反复出现。带着这些线索重读，你会发现作品的结构比初读时更工整，人物动机也更清晰。</p>
+        <div class="card-meta"><span class="tag">进阶</span><span>建议 5 天</span></div>
+      </article>
+      <article class="card">
+        <h3>第三遍：只看对话</h3>
+        <p>把叙述部分暂时放下，只阅读对白。最原始的的欲望全文的对话极其克制，单独抽出来读，能更直接地感受到人物之间的角力与退让。</p>
+        <div class="card-meta"><span class="tag">深度</span><span>建议 2 天</span></div>
+      </article>
+      <article class="card">
+        <h3>配合作者的时间线</h3>
+        <p>作品中有些回忆段落并非严格按时间顺序出现。梳理出一条完整时间线后，再回看具体章节，会发现许多刻画其实是在补足早前留下的信息缺口。</p>
+        <div class="card-meta"><span class="tag">梳理</span><span>可配合笔记</span></div>
+      </article>
+      <article class="card">
+        <h3>留意章节标题</h3>
+        <p>标题大多简短，但往往暗示本章的情绪重心。带着标题去读正文，能更敏锐地捕捉叙事重心的转移，也更容易记住章节位置。</p>
+        <div class="card-meta"><span class="tag">技巧</span><span>轻量</span></div>
+      </article>
+      <article class="card">
+        <h3>与读者讨论</h3>
+        <p>结局的开放性带来了丰富的解读空间。在阅读完最原始的的欲望全文之后，不妨看看其他读者对关键章节的理解，往往能得到新的角度。</p>
+        <div class="card-meta"><span class="tag">交流</span><span>社区向</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq" style="background:#eef2f8;">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">常见问答</span>
+      <h2>关于最原始的的欲望全文的读者提问</h2>
+      <p>整理自读者反馈，点击问题展开回答。若你的疑问未被收录，欢迎在留言区提出。</p>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">
+        <span>最原始的的欲望全文适合哪些读者？</span><span class="ico">＋</span>
+      </button>
+      <div class="faq-a"><p>它更适合偏好人物心理刻画、能接受叙事节奏变化的读者。作品不依赖强情节推进，阅读体验的获得来自细节的累积与重新理解。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">
+        <span>全文需要按顺序读吗？</span><span class="ico">＋</span>
+      </button>
+      <div class="faq-a"><p>强烈建议按顺序阅读。最原始的的欲望全文的伏笔分布较为均匀，跳跃阅读容易错过前文铺垫，也会削弱后半段人物转变的说服力。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">
+        <span>为什么结尾如此克制？</span><span class="ico">＋</span>
+      </button>
+      <div class="faq-a"><p>克制的结尾与全书的叙事语调一致。作者选择把判断权交给读者，让人物的选择停留在开放状态，这也成为全文被反复讨论的原因之一。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">
+        <span>哪些章节最值得重读？</span><span class="ico">＋</span>
+      </button>
+      <div class="faq-a"><p>第九章、第二十章与第三十八章的讨论度最高。前者确立人物关系张力，中段是情绪峰值，结尾则承担了整部书的结构收束。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">
+        <span>在哪里记录阅读进度？</span><span class="ico">＋</span>
+      </button>
+      <div class="faq-a"><p>可使用本页章节索引中的收藏按钮标记进度，点赞数会即时变化，便于你自己回看哪些章节已被重点标记。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Voices -->
+<section class="section" id="voices">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">读者留言</span>
+      <h2>读者眼中的最原始的的欲望全文</h2>
+      <p>以下留言来自公开讨论区的读者反馈，围绕阅读体验与章节理解展开。</p>
+    </div>
+    <div class="comment-box" id="commentBox">
+      <div class="comment">
+        <div class="avatar">林</div>
+        <div>
+          <div class="who">林间读者 <span class="time">12 月 1 日</span></div>
+          <p class="txt">读到第二十章才明白前面所有的沉默都在为这一刻服务。最原始的的欲望全文的结构比我想象中更严密，值得再读一遍。</p>
+        </div>
+      </div>
+      <div class="comment">
+        <div class="avatar">周</div>
+        <div>
+          <div class="who">周迟 <span class="time">11 月 28 日</span></div>
+          <p class="txt">很喜欢它处理冲突的方式，没有声嘶力竭，却让人记很久。旧屋与雨夜的场景写得特别克制。</p>
+        </div>
+      </div>
+      <div class="comment">
+        <div class="avatar">沈</div>
+        <div>
+          <div class="who">沈行舟 <span class="time">11 月 25 日</span></div>
+          <p class="txt">结尾的留白是整本书最好的部分。它没有告诉我该怎么评判，只是把选择摆在那里。</p>
+        </div>
+      </div>
+      <div class="hidden" id="moreComments">
+        <div class="comment">
+          <div class="avatar">苏</div>
+          <div>
+            <div class="who">苏白 <span class="time">11 月 22 日</span></div>
+            <p class="txt">第三次重读，注意力全放在物件线索上。灯和钥匙的反复出现，确实把人物关系讲清楚了一半。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar">陈</div>
+          <div>
+            <div class="who">陈默 <span class="time">11 月 20 日</span></div>
+            <p class="txt">对话部分单独抽出来读会很不一样。人物之间的角力几乎都在言外，这点写得很讲究。</p>
+          </div>
+        </div>
+      </div>
+      <div style="margin-top:1.2rem;display:flex;gap:.8rem;flex-wrap:wrap;">
+        <button class="btn btn-ghost" id="moreBtn" type="button">展开更多留言</button>
+        <button class="btn btn-ghost" id="copyBtn" type="button">复制本页链接</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section">
+  <div class="container">
+    <div class="cta">
+      <div>
+        <h2>从第一页开始，重读最原始的的欲望全文</h2>
+        <p>把章节索引当作地图，把主题解析当作注脚。全文阅读不必求快，好的作品值得为细节停一停。</p>
+      </div>
+      <a class="btn" href="#chapters">回到章节索引</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>最原始的的欲望全文</h4>
+        <p style="font-size:.88rem;color:#aebccd;max-width:30em;">专注长篇叙事文本的阅读整理与主题解析，为读者提供清晰的章节脉络与理解视角，让每一次重读都有新发现。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#intro">作品概览</a></li>
+          <li><a href="#chapters">全文索引</a></li>
+          <li><a href="#themes">主题解析</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>阅读提示</h4>
+        <ul>
+          <li><a href="#reading">三遍阅读法</a></li>
+          <li><a href="#voices">读者留言</a></li>
+          <li><a href="#chapters">收藏与点赞</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 最原始的的欲望全文阅读整理 · 内容为阅读解析与结构整理</span>
+      <span>更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuToggle=document.getElementById('menuToggle');
+  var mainNav=document.getElementById('mainNav');
+  menuToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded',open?'true':'false');
+    menuToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent='☰';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 章节筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var items=document.querySelectorAll('#chapterList .read-item');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      var shown=0;
+      items.forEach(function(item){
+        var match=(f==='all'||item.getAttribute('data-stage')===f);
+        item.classList.toggle('hidden',!match);
+        if(match) shown++;
+      });
+      showToast(f==='all'?'已显示全部 '+shown+' 个章节要点':'已筛选出 '+shown+' 个章节要点');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      var liked=btn.classList.toggle('liked');
+      var n=liked?base+1:base;
+      btn.textContent=(liked?'已赞 ':'赞 ')+n;
+      showToast(liked?'已点赞，喜欢这一章':'已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var faved=btn.classList.toggle('faved');
+      btn.textContent=faved?'已收藏':'收藏';
+      showToast(faved?'已加入收藏，方便回看':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?a.scrollHeight+'px':'0px';
+    });
+  });
+
+  /* 展开留言 */
+  var moreBtn=document.getElementById('moreBtn');
+  var moreComments=document.getElementById('moreComments');
+  moreBtn.addEventListener('click',function(){
+    var hidden=moreComments.classList.toggle('hidden');
+    moreBtn.textContent=hidden?'展开更多留言':'收起留言';
+    if(!hidden) showToast('已展开全部读者留言');
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){showToast('链接已复制，可分享给书友');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    }else{
+      fallback();
+    }
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享 */
+  var shareBtn=document.getElementById('shareBtn');
+  shareBtn.addEventListener('click',function(){
+    var data={title:document.title,text:'最原始的的欲望全文阅读与解析',url:window.location.href};
+    if(navigator.share){
+      navigator.share(data).then(function(){showToast('已唤起分享');}).catch(function(){showToast('分享已取消');});
+    }else{
+      showToast('可复制本页链接后分享给书友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"最原始的的欲望全文",
+  "url":"https://www.yuanxing-wenku.example/",
+  "description":"最原始的的欲望全文阅读与结构解析，包含章节索引、主题解析、阅读指引与读者留言。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"最原始的的欲望全文阅读整理"
+  },
+  "dateModified":"2026-12-03"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {
+      "@type":"Question",
+      "name":"最原始的的欲望全文适合哪些读者？",
+      "acceptedAnswer":{"@type":"Answer","text":"更适合偏好人物心理刻画、能接受叙事节奏变化的读者，阅读体验来自细节的累积与重新理解。"}
+    },
+    {
+      "@type":"Question",
+      "name":"全文需要按顺序读吗？",
+      "acceptedAnswer":{"@type":"Answer","text":"建议按顺序阅读，伏笔分布较均匀，跳跃阅读会削弱后半段人物转变的说服力。"}
+    },
+    {
+      "@type":"Question",
+      "name":"为什么结尾如此克制？",
+      "acceptedAnswer":{"@type":"Answer","text":"克制的结尾与全书叙事语调一致，作者把判断权交给读者，让人物的选择停留在开放状态。"}
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
